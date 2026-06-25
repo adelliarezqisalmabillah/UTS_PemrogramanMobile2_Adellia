@@ -1,5 +1,5 @@
 # My Diary Adel 
-# Project UTS Pemrograman Mobile 2
+# Project UAS Pemrograman Mobile 2
 **Nama:** Adellia Rezqi Salmabillah
 **NIM:** 312410395
 **Kelas:** TI.24.A4/I241D
